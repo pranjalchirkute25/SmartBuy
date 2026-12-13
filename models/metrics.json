@@ -1,0 +1,227 @@
+{
+  "trained_at": "2026-12-13T20:40:54",
+  "products": 188,
+  "unseen_products": 45,
+  "train_rows": 120000,
+  "augmented_rows": 24000,
+  "test_rows": 109040,
+  "test_start": "2026-07-15",
+  "data_start": "2024-12-14",
+  "data_end": "2026-12-13",
+  "horizon_days": 7,
+  "drop_threshold": 0.03,
+  "regressor": {
+    "model": "RandomForestRegressor",
+    "mae_inr": 838.16,
+    "baseline_mae_inr": 1513.96,
+    "mape_pct": 1.85,
+    "baseline_mape_pct": 3.52,
+    "improvement_pct": 44.6
+  },
+  "classifier": {
+    "model": "GradientBoostingClassifier",
+    "baseline_label": "BUY NOW",
+    "accuracy": 0.9076,
+    "baseline_accuracy": 0.7289,
+    "precision": 0.9605,
+    "recall": 0.6873,
+    "f1": 0.8013,
+    "roc_auc": 0.877,
+    "confusion_matrix": [
+      [
+        78643,
+        836
+      ],
+      [
+        9243,
+        20318
+      ]
+    ],
+    "wait_rate_test": 0.2711
+  },
+  "seen_products": {
+    "rows": 82940,
+    "mae_inr": 792.33,
+    "baseline_mae_inr": 1439.9,
+    "mape_pct": 1.88,
+    "baseline_mape_pct": 3.58,
+    "improvement_pct": 45.0,
+    "accuracy": 0.9063,
+    "baseline_accuracy": 0.726,
+    "precision": 0.9673,
+    "recall": 0.6811,
+    "f1": 0.7994,
+    "roc_auc": 0.8767,
+    "wait_rate": 0.274,
+    "confusion_matrix": [
+      [
+        59692,
+        523
+      ],
+      [
+        7247,
+        15478
+      ]
+    ]
+  },
+  "unseen_products_eval": {
+    "rows": 26100,
+    "mae_inr": 983.78,
+    "baseline_mae_inr": 1749.31,
+    "mape_pct": 1.77,
+    "baseline_mape_pct": 3.32,
+    "improvement_pct": 43.8,
+    "accuracy": 0.9115,
+    "baseline_accuracy": 0.7381,
+    "precision": 0.9393,
+    "recall": 0.708,
+    "f1": 0.8074,
+    "roc_auc": 0.8775,
+    "wait_rate": 0.2619,
+    "confusion_matrix": [
+      [
+        18951,
+        313
+      ],
+      [
+        1996,
+        4840
+      ]
+    ]
+  },
+  "by_category": {
+    "Accessory": {
+      "rows": 4640,
+      "mape_pct": 2.15,
+      "baseline_mape_pct": 3.76,
+      "accuracy": 0.8933,
+      "baseline_accuracy": 0.7075,
+      "wait_rate": 0.2925
+    },
+    "Appliance": {
+      "rows": 18560,
+      "mape_pct": 1.77,
+      "baseline_mape_pct": 3.58,
+      "accuracy": 0.9138,
+      "baseline_accuracy": 0.7272,
+      "wait_rate": 0.2728
+    },
+    "Audio": {
+      "rows": 10440,
+      "mape_pct": 2.26,
+      "baseline_mape_pct": 4.27,
+      "accuracy": 0.8981,
+      "baseline_accuracy": 0.7103,
+      "wait_rate": 0.2897
+    },
+    "Camera": {
+      "rows": 3480,
+      "mape_pct": 1.48,
+      "baseline_mape_pct": 2.61,
+      "accuracy": 0.9313,
+      "baseline_accuracy": 0.7615,
+      "wait_rate": 0.2385
+    },
+    "Gaming": {
+      "rows": 3480,
+      "mape_pct": 1.77,
+      "baseline_mape_pct": 2.18,
+      "accuracy": 0.9147,
+      "baseline_accuracy": 0.7779,
+      "wait_rate": 0.2221
+    },
+    "Laptop": {
+      "rows": 15660,
+      "mape_pct": 1.73,
+      "baseline_mape_pct": 3.24,
+      "accuracy": 0.9119,
+      "baseline_accuracy": 0.7382,
+      "wait_rate": 0.2618
+    },
+    "Monitor": {
+      "rows": 4060,
+      "mape_pct": 1.82,
+      "baseline_mape_pct": 3.55,
+      "accuracy": 0.8988,
+      "baseline_accuracy": 0.7155,
+      "wait_rate": 0.2845
+    },
+    "Smartphone": {
+      "rows": 30160,
+      "mape_pct": 1.81,
+      "baseline_mape_pct": 3.54,
+      "accuracy": 0.9104,
+      "baseline_accuracy": 0.7257,
+      "wait_rate": 0.2743
+    },
+    "TV": {
+      "rows": 9860,
+      "mape_pct": 1.98,
+      "baseline_mape_pct": 4.08,
+      "accuracy": 0.8981,
+      "baseline_accuracy": 0.7183,
+      "wait_rate": 0.2817
+    },
+    "Tablet": {
+      "rows": 4640,
+      "mape_pct": 1.74,
+      "baseline_mape_pct": 2.77,
+      "accuracy": 0.8991,
+      "baseline_accuracy": 0.7629,
+      "wait_rate": 0.2371
+    },
+    "Wearable": {
+      "rows": 4060,
+      "mape_pct": 1.87,
+      "baseline_mape_pct": 3.31,
+      "accuracy": 0.8966,
+      "baseline_accuracy": 0.7268,
+      "wait_rate": 0.2732
+    }
+  },
+  "feature_importance": {
+    "regressor": {
+      "f_ratio_ma7": 0.02010591923434957,
+      "f_ratio_ma30": 0.03384917088043475,
+      "f_ratio_min30": 0.013381792592269192,
+      "f_ratio_max30": 0.013983755366884752,
+      "f_chg_1d": 0.006964116758247396,
+      "f_chg_7d": 0.010683644945881948,
+      "f_vol14": 0.027519149282535293,
+      "f_price_vs_mrp": 0.028381779934945155,
+      "f_cross_store_ratio": 0.01730964603453018,
+      "f_days_to_sale": 0.6481598869144773,
+      "f_days_since_sale": 0.015724882252495166,
+      "f_in_sale": 0.0019796974251151548,
+      "f_next_sale_depth": 0.07101203569486253,
+      "f_month": 0.011818828781718662,
+      "f_dow": 0.01195919684754196,
+      "f_is_weekend": 0.0009594391702362453,
+      "f_store": 0.0316721794171549,
+      "f_category": 0.00972878943175813,
+      "f_log_price": 0.024806089034561763
+    },
+    "classifier": {
+      "f_ratio_ma7": 0.007661600045693501,
+      "f_ratio_ma30": 0.006880788305944325,
+      "f_ratio_min30": 0.0031916270856428546,
+      "f_ratio_max30": 0.0012202712724919717,
+      "f_chg_1d": 0.0031793168479927335,
+      "f_chg_7d": 0.0018844668501806167,
+      "f_vol14": 0.0012186306189592006,
+      "f_price_vs_mrp": 0.011900232613883486,
+      "f_cross_store_ratio": 0.008456904537105259,
+      "f_days_to_sale": 0.9358204145965716,
+      "f_days_since_sale": 0.0012808746681743067,
+      "f_in_sale": 0.00012178198052507513,
+      "f_next_sale_depth": 0.0033850870997611093,
+      "f_month": 0.002837970156069414,
+      "f_dow": 0.00012743696187585233,
+      "f_is_weekend": 1.4563915047161643e-05,
+      "f_store": 0.003039555137969743,
+      "f_category": 0.0015172789429766904,
+      "f_log_price": 0.00626119836313522
+    }
+  },
+  "train_seconds": 313.7
+}
