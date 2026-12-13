@@ -26,7 +26,7 @@ from src.collectors import (SourceError, check_serpapi_key, fetch_catalog, fetch
 from src.data_generator import build_dataset, product_history
 from src.features import FEATURE_LABELS, next_sale_info
 from src.matching import match_offers, product_key
-from src.models import train_models
+from src.models import models_ready, train_models
 from src.scoring import score_offers
 
 st.set_page_config(page_title="SmartBuy", page_icon="🛒", layout="wide")
@@ -79,8 +79,8 @@ def get_advisor() -> Advisor:
 
 
 def first_run_setup():
-    """Generate the dataset and train the models the first time the app runs."""
-    if not config.HISTORY_CSV.exists() or not config.REGRESSOR_PATH.exists():
+    """Train the models only when the pretrained deployment artifacts are missing."""
+    if not models_ready():
         with st.spinner("First run: generating the historical dataset and training the ML models "
                         "(about 2 minutes)..."):
             train_models(verbose=False)
