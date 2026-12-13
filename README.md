@@ -198,7 +198,22 @@ SerpAPI** and are logged to SQLite as real history. Sale dates in `config.py` ar
 | Run tests | `python -m pytest -q` |
 | Use a different port | `python -m streamlit run app.py --server.port 8502` |
 
-## 7. Troubleshooting
+## 7. Deploy to Streamlit Community Cloud
+
+1. Push this repository to GitHub.
+2. Open [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub.
+3. Choose **Create app**, select this repository and `main` branch, set **Main file path** to `app.py`, and deploy.
+4. In **App settings → Secrets**, add:
+
+```toml
+SERPAPI_KEY = "your_serpapi_key"
+```
+
+Do not commit `SERPAPI_KEY` or `.streamlit/secrets.toml`. The app will generate its training data and models on first startup when they are not present in the repository.
+
+After deployment, the app URL will have the form `https://<app-name>.streamlit.app`.
+
+## 8. Troubleshooting
 
 | Problem | Fix |
 |---|---|
